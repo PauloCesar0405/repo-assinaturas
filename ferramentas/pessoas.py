@@ -641,6 +641,26 @@ PESSOAS = {
         "crop": (110, 35, 1053, 770),
         "espelhar": False,
     },
+    "claudio-almeida": {
+        # nome completo (26 ch) cabe no corpo cheio de 50, com 15px de folga
+        "nome": "Claudio Fontenelle Almeida",
+        "cargo": "ATENDIMENTO",
+        "tel": "+55 21 97963-9790",
+        "whatsapp": "5521979639790",
+        "email": "claudio@timeforte.com",
+        "endereco": ENDERECO_SEDE,
+        "maps": MAPS_SEDE,
+        "foto": "claudio-almeida-limpo.png",
+        # foto de 09/12/2026: "Retrato de busto em verde oliva" (1254x1254,
+        # PNG já recortado). O corpo veio com alpha 253: reescalei (x255/253)
+        # e tirei 124 pixels de poeira longe do corpo. Borda limpa
+        # (luminância 84, sem halo). A cabeça fica em ~64% do painel, como nos
+        # outros homens. Com 1.283 o ombro direito saía cortado reto pela
+        # borda do crop, com uma cunha de laranja ao lado: o crop é mais largo
+        # (1.46, como o da Gabriela) para o ombro passar sob a diagonal.
+        "crop": (35, 19, 1263, 860),
+        "espelhar": False,
+    },
 }
 
 
