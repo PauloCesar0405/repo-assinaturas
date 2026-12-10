@@ -661,6 +661,26 @@ PESSOAS = {
         "crop": (35, 19, 1263, 860),
         "espelhar": False,
     },
+    "juliana-carvalhal": {
+        "nome": "Juliana Souza Carvalhal",
+        "cargo": "GERENTE FINANCEIRA",
+        # mesmo número do Thamerson e da Miriam (linha do financeiro)
+        "tel": "+55 21 96718-9010",
+        "whatsapp": "5521967189010",
+        "email": "julianacarvalhal@timeforte.com",
+        "endereco": ENDERECO_SEDE,
+        "maps": MAPS_SEDE,
+        "foto": "juliana-carvalhal-limpo.png",
+        # foto de 10/12/2026: "Retrato feminino com fundo transparente"
+        # (1261x1247, PNG já recortado). O corpo veio com alpha 253:
+        # reescalei (x255/253) e tirei 37 pixels de poeira longe do corpo.
+        # Borda limpa, sem halo (a luminância de borda, 152, é do cabelo
+        # loiro). A cabeça fica em ~65% do painel, como nas outras mulheres.
+        # Os ombros só encostam nas laterais da foto abaixo de y=1094, fora do
+        # crop, então a proporção padrão de 1.283 basta.
+        "crop": (-30, 0, 1304, 1040),
+        "espelhar": False,
+    },
 }
 
 
