@@ -663,7 +663,7 @@ PESSOAS = {
     },
     "juliana-carvalhal": {
         "nome": "Juliana Souza Carvalhal",
-        "cargo": "GERENTE FINANCEIRO",
+        "cargo": "GERENTE FINANCEIRA",
         # mesmo número do Thamerson e da Miriam (linha do financeiro)
         "tel": "+55 21 96718-9010",
         "whatsapp": "5521967189010",
